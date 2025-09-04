@@ -1,0 +1,203 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Vinicius Orlando</title>
+    <style>
+        :root {
+            --primary: #0d6efd;
+            --secondary: #f5f5f5;
+            --text: #333;
+            --white: #fff;
+        }
+
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: var(--secondary);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+
+        header {
+            background: linear-gradient(135deg, var(--primary), #004aad);
+            color: var(--white);
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+        }
+
+
+        section {
+            background: var(--white);
+            margin-bottom: 30px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+        }
+
+
+        h2 {
+            color: var(--primary);
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+
+        li {
+            margin-bottom: 15px;
+        }
+
+
+        .job-title {
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: var(--primary);
+            color: var(--white);
+            margin-top: 20px;
+        }
+
+
+        .contact a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+<header>
+    <h1>Vinicius Orlando de Souza</h1>
+    <p>Analista de Dados Jr. | Ciência da Computação | IA, Machine Learning e Data Science</p>
+</header>
+
+
+<div class="container">
+
+
+    <section>
+        <h2>Resumo Profissional</h2>
+        <p>Formado em Ciência da Computação, com experiência em Análise de Dados, Programação e Automação de Processos. Atualmente cursando pós-graduação em Inteligência Artificial, Machine Learning e Data Science. Experiência com BigQuery, Looker Studio, Oracle, Google Cloud Platform e Excel Avançado. Forte capacidade analítica e foco em soluções baseadas em dados e melhoria contínua.</p>
+    </section>
+
+
+    <section>
+        <h2>Experiência Profissional</h2>
+        <ul>
+            <li>
+                <span class="job-title">SulAmérica – Analista de Dados Jr. (Set/2023 – Atual)</span><br>
+                Análise de dados e automação com Python, desenvolvimento de dashboards no Looker Studio, ETL com BigQuery e Oracle, criação de formulários VBA Script e interfaces no Google Colab.
+            </li>
+            <li>
+                <span class="job-title">F360 – Analista de Dados Jr. (Out/2022 – Jun/2023)</span><br>
+                Manipulação de dados com Python, SQL e NoSQL, criação de rotinas Shell Script, uso do Google Cloud e elaboração de dashboards.
+            </li>
+            <li>
+                <span class="job-title">Akiposso+ – Analista de Dados Jr. (Mai/2022 – Ago/2022)</span><br>
+                Consultas SQL, desenvolvimento em Python e dashboards com BigQuery.
+            </li>
+            <li>
+                <span class="job-title">Nokia – Estagiário Engenharia de Dados NPO (Ago/2021 – Mai/2022)</span><br>
+                Implementação e manutenção de APIs, consultas em bancos de dados, criação de gráficos em Power BI e Redash, gestão de repositórios GitLab.
+            </li>
+            <li>
+                <span class="job-title">Ainfotec – Técnico de Informática (Jan/2020 – Ago/2021)</span><br>
+                Suporte técnico, manutenção de dispositivos Apple e gerenciamento de peças.
+            </li>
+        </ul>
+    </section>
+
+
+    <section>
+        <h2>Formação Acadêmica</h2>
+        <ul>
+            <li>Pós-graduação em Inteligência Artificial, Machine Learning e Data Science – Faculdade Vincit – (Cursando, 2025)</li>
+            <li>Bacharelado em Ciência da Computação – Universidade Nove de Julho – (2022)</li>
+        </ul>
+    </section>
+
+
+    <section>
+        <h2>Certificações</h2>
+        <ul>
+            <li>Programação Python – Udemy – 2023</li>
+            <li>Manipulação e Análise de Dados com Pandas – Udemy – 2022</li>
+            <li>Python Essential Training – 2022</li>
+            <li>Python for Data Visualization – 2022</li>
+            <li>SQL – 2022</li>
+        </ul>
+    </section>
+
+
+    <section>
+        <h2>Idiomas</h2>
+        <p>Inglês – Avançado</p>
+    </section>
+
+
+    <section class="contact">
+        <h2>Contato</h2>
+        <p>📞 (11) 94078-8539 | 📧 <a href="mailto:v.orlandodesouza@outlook.com">v.orlandodesouza@outlook.com</a></p>
+        <p>📍 São Paulo - SP</p>
+        <p>🔗 <a href="https://www.linkedin.com/in/viniciusorlando" target="_blank">LinkedIn</a></p>
+    </section>
+
+
+</div>
+
+
+<footer>
+    <p>© 2025 Vinicius Orlando - Portfólio Profissional</p>
+</footer>
+
+
+</body>
+</html>
